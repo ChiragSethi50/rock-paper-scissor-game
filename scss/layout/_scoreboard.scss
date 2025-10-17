@@ -1,0 +1,53 @@
+.scoreboard {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    @include flexCenter;
+    flex-direction: column;
+    flex-wrap: wrap;
+
+    @include mq(940px) {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 930px;
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+
+    .scoreboard-subsection {
+        width: calc(100% - 5px);
+        max-width: 500px;
+
+        @include mq(800px) {
+            max-width: 450px;
+        }
+
+        .scoreboard-header {
+            width: 100%;
+            background-color: $text-color;
+            color: $bgcolor;
+            @include flexCenter;
+            justify-content: space-between;
+
+            span {
+                margin: 0 10px;
+            }
+        }
+
+        .scoreboard-table {
+            width: 100%;
+            margin: 0 0 20px;
+        }
+
+        .scoreboard-cell {
+            text-align: center;
+            border: 1px solid $text-color;
+        }
+
+        .scoreboard-cell:hover {
+            outline: none;
+            background-color: $text-color;
+            color: $bgcolor;
+        }
+    }
+}

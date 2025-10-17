@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap" rel="stylesheet">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="./css/main.min.css">
+    <script src="./js/main.js" type="module"></script>
+</head>
+
+<body>
+    <main>
+
+        <h1 class="center" tabindex="0">Rock Paper Scissors</h1>
+        <a href="#p1msg" class="skip-link">Skip scoreboard</a>
+        <section id="scoreboard" class="scoreboard">
+            <h2 class="offscreen">Scoreboards</h2>
+            <subsection id="all-time" class="scoreboard-subsection">
+                <h3 class="offscreen">All Time Scoreboard</h3>
+                <div class="scoreboard-header" aria-hidden="true">
+                    <span title="Player One">Player</span>
+                    <span>All Time</span>
+                    <span title="Computer Player">Comp</span>
+                </div>
+
+                <table class="scoreboard-table">
+                    <tr>
+                        <td id="player-all-time-score" class="scoreboard-cell ">0</td>
+                        <td id="computer-all-time-score" class="scoreboard-cell">0</td>
+                    </tr>
+                </table>
+            </subsection>
+
+            <subsection id="session" class="scoreboard-subsection">
+                <h3 class="offscreen">Session Scoreboard</h3>
+                <div class="scoreboard-header" aria-hidden="true">
+                    <span title="Player One">Player</span>
+                    <span>Session</span>
+                    <span title="Computer Player">Comp</span>
+                </div>
+
+                <table class="scoreboard-table">
+                    <tr>
+                        <td id="player-session-score" class="scoreboard-cell">0</td>
+                        <td id="computer-session-score" class="scoreboard-cell">0</td>
+                    </tr>
+                </table>
+            </subsection>
+        </section>
+
+        <section class="colCenter">
+            <subsection id="player-choices" class="player-choices">
+                <h2 id="p1msg" class="center">
+                    Player Chooses From...
+                </h2>
+                <div id="gameboard" class="gameboard">
+                    <div id="rock" class="gameboard-cell">
+                        <img src="./assets/rock.png" alt="rock">
+                    </div>
+                    <div id="paper" class="gameboard-cell">
+                        <img src="./assets/paper.png" alt="paper">
+                    </div>
+                    <div id="scissors" class="gameboard-cell">
+                        <img src="./assets/scissors.png" alt="scissors">
+                    </div>
+                </div>
+            </subsection>
+
+            <subsection id="computer-choices" class="computer-choices">
+                <h2 id="cmsg" class="center">
+                    Computer Chooses From...
+                </h2>
+                <div id="gameboard" class="gameboard">
+                    <div id="rock" class="gameboard-cell">
+                        <img src="./assets/rock.png" alt="rock">
+                    </div>
+                    <div id="paper" class="gameboard-cell">
+                        <img src="./assets/paper.png" alt="paper">
+                    </div>
+                    <div id="scissors" class="gameboard-cell">
+                        <img src="./assets/scissors.png" alt="scissors">
+                    </div>
+                </div>
+            </subsection>
+        </section>
+    </main>
+
+    <form class="play-again-form">
+        <button class="play-again">Play Again</button>
+    </form>
+
+</body>
+
+</html>
